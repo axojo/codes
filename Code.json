@@ -1,1 +1,39 @@
-
+{
+  "version": 1,
+  "updatedAt": "2026-08-17T10:03:00Z",
+  "codes": {
+    "BIENVENUE": {
+      "rewards": {
+        "coins": 250
+      },
+      "duration": {
+        "days": 0,
+        "hours": 0,
+        "minutes": 0
+      }
+    },
+    "SUMMER2026": {
+      "rewards": {
+        "coins": 500,
+        "gems": 25
+      },
+      "duration": {
+        "days": 7,
+        "hours": 12,
+        "minutes": 0
+      }
+    },
+    "FLASH30": {
+      "rewards": {
+        "coins": 1000
+      },
+      "duration": {
+        "days": 0,
+        "hours": 0,
+        "minutes": 30
+      },
+      "maxUses": 500
+    },
+    "NOEL2025": "BL"
+  }
+}
